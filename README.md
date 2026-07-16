@@ -3,7 +3,7 @@
 ## NIM : 312410344
 ## Kelas : I241D
 
-## Praktikum 9 - Implemntasi AJAX PAgination & Search
+## Praktikum 9 - Implementasi AJAX Pagination & Search
 Pada praktikum pertemuan 9 dilakukan implementasi AJAX (Asynchronous JavaScript and XML) menggunakan jQuery pada sistem manajemen artikel berbasis CodeIgniter 4. AJAX digunakan untuk menampilkan data artikel tanpa melakukan refresh halaman sehingga aplikasi menjadi lebih interaktif dan responsif.
 
 ## ## Fitur yang Diimplementasikan
